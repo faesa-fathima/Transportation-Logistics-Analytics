@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>On-Time Delivery Dashboard</title>
+</head>
+<body>
+    <h1>On-Time Delivery Rate</h1>
+    <p><strong>Overall On-Time Rate:</strong> {{ kpi }}</p>
+    <p><strong>Average Delivery Time:</strong> {{ avg_time }}</p>
+    <img src="/static/delivery_time_distribution.png" width="600"><br>
+    <img src="/static/on_time_vs_delayed.png" width="600"><br>
+    <img src="/static/on_time_by_vehicle.png" width="600">
+      <div style="text-align: center; margin-top: 40px;">
+        <a href="/" style="
+            background-color: #0F4880;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        ">🔙 Back to Home</a>
+    </div>
+</body>
+</html>
